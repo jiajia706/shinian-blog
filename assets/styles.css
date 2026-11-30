@@ -253,6 +253,16 @@ a:hover { color: var(--primary-dark); }
 .post-content { font-size: 16px; line-height: 1.9; color: #333; }
 .post-content p { margin: 0 0 16px; }
 .post-content img { max-width: 100%; border-radius: 8px; }
+/* 教程类文章排版：小标题 / 步骤列表 / 代码块 / 提示框 */
+.post-content h3 { font-size: 19px; margin: 26px 0 12px; padding-left: 10px; border-left: 3px solid #5b7cfa; color: #1a2340; }
+.post-content h4 { font-size: 16px; margin: 18px 0 8px; color: #1a2340; }
+.post-content ol, .post-content ul { margin: 0 0 16px; padding-left: 24px; }
+.post-content li { margin-bottom: 8px; }
+.post-content pre { background: #f6f8fb; border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.7; margin: 0 0 16px; }
+.post-content code { background: #f0f2f7; border-radius: 4px; padding: 1px 5px; font-size: 14px; }
+.post-content pre code { background: none; padding: 0; }
+.post-content strong { color: #1a2340; }
+.post-content blockquote { border-left: 3px solid var(--border); padding-left: 14px; color: var(--muted); margin: 0 0 16px; }
 .back-link { display: inline-block; margin-top: 26px; font-weight: 600; }
 
 /* ---------- Footer ---------- */
